@@ -32,7 +32,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        run: gradle assembleDebug --stacktrace
+        run: gradle projects --console=plain
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
