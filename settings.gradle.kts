@@ -15,3 +15,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "AveoANC"
 include(":app")
+project(":app").buildFileName = "build.gradle.kts"
