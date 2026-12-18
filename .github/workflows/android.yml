@@ -32,7 +32,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        run: gradle :app:properties --console=plain | grep -E "^(buildFile|plugins):"
+        run: gradle help --info --console=plain
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
