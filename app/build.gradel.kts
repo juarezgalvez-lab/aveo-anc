@@ -25,3 +25,4 @@ android {
         jvmTarget = "17"
     }
 }
+println("DIAGNOSTICO AVEO ANC: ARCHIVO APP DETECTADO")
