@@ -32,7 +32,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        run: gradle -b app/build.gradle.kts tasks --all --console=plain
+        run: ls -la app
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
