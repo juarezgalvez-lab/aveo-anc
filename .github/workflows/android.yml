@@ -32,7 +32,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Compilar APK
-        run: ls -la && gradle projects --console=plain
+        run: gradle :app:buildEnvironment --console=plain
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
